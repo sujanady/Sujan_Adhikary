@@ -19,7 +19,7 @@ const About = () => {
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-8">
                     {/* Profile Picture (optional) */}
                     <img
-                        src="/my.png" // Add your image in /public folder
+                        src="/sujan.jpeg" // Add your image in /public folder
                         alt="Sujan Adhikary"
                         className="w-36 h-36 rounded-full object-cover shadow-lg border-4 border-yellow-400"
                     />
@@ -97,7 +97,7 @@ const About = () => {
                     <h2 className="text-3xl sm:text-4xl font-semibold text-white tracking-wide">Education</h2>
                 </div>
 
-                {/* University Card */}
+                {/* Bsc IT AI */}
                 <div className="flex flex-col sm:flex-row items-center gap-8 bg-gradient-to-r from-slate-800 to-slate-900 p-8 rounded-2xl shadow-xl transition-transform hover:scale-[1.02] hover:shadow-2xl">
                     {/* Logo */}
                     <img
@@ -125,6 +125,33 @@ const About = () => {
                             <p className="text-xl sm:text-2xl">
                                 <span className="font-semibold">CGPA:</span> 8.53
                             </p>
+                        </div>
+                    </div>
+                </div>
+                
+                {/* MSC AI ML */}
+                <div className="flex flex-col sm:flex-row items-center gap-8 bg-gradient-to-r from-slate-800 to-slate-900 p-8 rounded-2xl shadow-xl transition-transform hover:scale-[1.02] hover:shadow-2xl">
+                    {/* Logo */}
+                    <img
+                        className="w-32 sm:w-40 h-auto bg-white p-3 rounded-xl shadow-md object-contain"
+                        src="/IGNOU.png"
+                        alt="IGNOU Logo"
+                    />
+
+                    {/* Details */}
+                    <div className="text-center sm:text-left space-y-3">
+                        <p className="text-2xl sm:text-3xl font-bold text-yellow-400">
+                            India Gandhi National Open University (IGNOU)
+                        </p>
+
+                        <div className="pt-4 space-y-1 text-white">
+                            <p className="text-xl sm:text-2xl">
+                                <span className="font-semibold">Degree:</span> M.Sc in Artificial Intelligence and Machine Learning
+                            </p>
+                            <p className="text-xl sm:text-2xl">
+                                <span className="font-semibold">Year:</span> 2026 – Present
+                            </p>
+                            
                         </div>
                     </div>
                 </div>

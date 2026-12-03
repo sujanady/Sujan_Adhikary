@@ -8,10 +8,10 @@ function App() {
 
   return (
     <>
-      < Navbar />
-      <Body />
-      <About />
-      <Projects />
+      < Navbar /> {/*the main navigation bar of the website*/}
+      <Body />    {/*the first section of the website which is the landing page of the website*/}
+      <About />  {/* My introduction */}
+      <Projects /> {/* Projects */}
 
     </>
   )

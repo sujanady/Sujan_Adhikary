@@ -65,9 +65,12 @@ const Body = () => {
 
           {/* Resume Button */}
           <div className="mt-10">
-            <button className="font-bold bg-gradient-to-r from-sky-500 to-blue-600 text-amber-300 px-8 py-3 rounded-lg ring-1 ring-slate-400 hover:scale-105 hover:shadow-lg transition-all">
+            <a href="resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold bg-gradient-to-r from-sky-500 to-blue-600 text-amber-300 px-8 py-3 rounded-lg ring-1 ring-slate-400 hover:scale-105 hover:shadow-lg transition-all">
               Resume
-            </button>
+            </a>
           </div>
         </div>
       </div>

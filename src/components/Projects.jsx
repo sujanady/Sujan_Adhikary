@@ -13,7 +13,7 @@ function Project({ link, title, des }) {
         )}
         <img
           className="w-12 h-12 rounded-full bg-white ring-2 ring-white hover:opacity-80 transition-opacity cursor-pointer"
-          src="/github.png"
+          src="/github.svg"
           alt="github"
         />
       </div>
